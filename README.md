@@ -4,15 +4,15 @@
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/raviteja-mutyala-786a66291/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://mutyala-raviteja.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-6366f1?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/></a>
-<a href="mailto:raviteja.mutyala.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://huggingface.co/MRaviteja"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
+<a href="https://www.linkedin.com/in/raviteja-mutyala-786a66291/"><img src="https://img.shields.io/badge/LinkedIn-8a2a2e?style=for-the-badge&logo=linkedin&logoColor=e8e2dc" alt="LinkedIn"/></a>
+<a href="https://mutyala-raviteja.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-8a2a2e?style=for-the-badge&logo=netlify&logoColor=e8e2dc" alt="Portfolio"/></a>
+<a href="mailto:raviteja.mutyala.dev@gmail.com"><img src="https://img.shields.io/badge/Email-8a2a2e?style=for-the-badge&logo=gmail&logoColor=e8e2dc" alt="Email"/></a>
+<a href="https://huggingface.co/MRaviteja"><img src="https://img.shields.io/badge/Hugging%20Face-8a2a2e?style=for-the-badge&logo=huggingface&logoColor=e8e2dc" alt="Hugging Face"/></a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=raviteja-core&label=Profile%20Views&color=8b5cf6&style=flat" alt="profile views"/>
-<img src="https://img.shields.io/github/followers/raviteja-core?label=Followers&style=flat&color=8b5cf6" alt="followers"/>
+<img src="https://komarev.com/ghpvc/?username=raviteja-core&label=Profile%20Views&color=e5484d&labelColor=110c04&style=flat" alt="profile views"/>
+<img src="https://img.shields.io/github/followers/raviteja-core?label=Followers&style=flat&color=e5484d&labelColor=110c04" alt="followers"/>
 
 </div>
 
@@ -43,7 +43,7 @@ I enjoy every phase of building software, from initial architecture to debugging
       <p align="center">Event-driven judge on <b>Rust · Python · Kafka · Kubernetes</b>. Transactional outbox, gVisor-sandboxed runners, and a custom Rust scheduler with priority aging for multi-tenant fairness.</p>
       <p align="center">
         <a href="https://github.com/raviteja-core/Forged-In-Code">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=Forged-In-Code&theme=tokyonight&hide_border=true&v=2" />
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=Forged-In-Code&bg_color=110c04&title_color=e5484d&text_color=e8e2dc&icon_color=e5484d&border_color=4a1c1c&v=2" />
         </a>
       </p>
     </td>
@@ -53,7 +53,7 @@ I enjoy every phase of building software, from initial architecture to debugging
       <p align="center">OAuth 2.0 / OIDC server and Zanzibar-style ReBAC engine in <b>Go</b>, with TOTP MFA, SCIM, hash-chained audit logs and a Spring Boot starter.</p>
       <p align="center">
         <a href="https://github.com/raviteja-core/Keystone">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=Keystone&theme=tokyonight&hide_border=true&v=2" />
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=Keystone&bg_color=110c04&title_color=e5484d&text_color=e8e2dc&icon_color=e5484d&border_color=4a1c1c&v=2" />
         </a>
       </p>
     </td>
@@ -65,7 +65,7 @@ I enjoy every phase of building software, from initial architecture to debugging
       <p align="center">Benchmark for access control in tool-calling agents. LoRA-tuned Qwen2.5-3B raised strict task success from <b>49.5% → 99.0%</b> on a synthetic test set.</p>
       <p align="center">
         <a href="https://github.com/raviteja-core/permbench">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=permbench&theme=tokyonight&hide_border=true&v=2" />
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=permbench&bg_color=110c04&title_color=e5484d&text_color=e8e2dc&icon_color=e5484d&border_color=4a1c1c&v=2" />
         </a>
       </p>
     </td>
@@ -75,7 +75,7 @@ I enjoy every phase of building software, from initial architecture to debugging
       <p align="center">Rust matching engine with an arena-backed order book and lock-free SPSC pipeline. Peaks at <b>14.26M events/sec</b>, driven by self-exciting Hawkes order flow.</p>
       <p align="center">
         <a href="https://github.com/raviteja-core/avellaneda-mm-sim">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=avellaneda-mm-sim&theme=tokyonight&hide_border=true&v=2" />
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=avellaneda-mm-sim&bg_color=110c04&title_color=e5484d&text_color=e8e2dc&icon_color=e5484d&border_color=4a1c1c&v=2" />
         </a>
       </p>
     </td>
@@ -87,7 +87,7 @@ I enjoy every phase of building software, from initial architecture to debugging
       <p align="center">QLoRA-tuned Qwen2.5-3B for schema-strict tool calling, served locally via MCP. <b>100% schema compliance</b> and <b>99.8%</b> end-to-end correctness on 557 adversarial examples.</p>
       <p align="center">
         <a href="https://github.com/raviteja-core/ReportGenie-AI">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=ReportGenie-AI&theme=tokyonight&hide_border=true&v=2" />
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=ReportGenie-AI&bg_color=110c04&title_color=e5484d&text_color=e8e2dc&icon_color=e5484d&border_color=4a1c1c&v=2" />
         </a>
       </p>
     </td>
@@ -97,7 +97,7 @@ I enjoy every phase of building software, from initial architecture to debugging
       <p align="center">Built on <b>AWS Lambda · DynamoDB · Step Functions</b> with idempotent, transactional claims that keep inventory consistent.</p>
       <p align="center">
         <a href="https://github.com/raviteja-core/Blanketrun">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=Blanketrun&theme=tokyonight&hide_border=true&v=2" />
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=Blanketrun&bg_color=110c04&title_color=e5484d&text_color=e8e2dc&icon_color=e5484d&border_color=4a1c1c&v=2" />
         </a>
       </p>
     </td>
@@ -245,12 +245,12 @@ I enjoy every phase of building software, from initial architecture to debugging
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=raviteja-core&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true&count_private=true" width="48%"/>
-<img src="https://streak-stats.demolab.com/?user=raviteja-core&theme=tokyonight&hide_border=true" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=raviteja-core&show_icons=true&hide_rank=true&count_private=true&bg_color=110c04&title_color=e5484d&text_color=e8e2dc&icon_color=e5484d&border_color=4a1c1c" width="48%"/>
+<img src="https://streak-stats.demolab.com/?user=raviteja-core&background=110c04&border=4a1c1c&stroke=4a1c1c&ring=e5484d&fire=e5484d&currStreakNum=e8e2dc&sideNums=e8e2dc&currStreakLabel=e5484d&sideLabels=8d857e&dates=8d857e" width="48%"/>
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raviteja-core&layout=compact&theme=tokyonight&hide_border=true" width="50%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raviteja-core&layout=compact&bg_color=110c04&title_color=e5484d&text_color=e8e2dc&icon_color=e5484d&border_color=4a1c1c" width="50%"/>
 
 <br/><br/>
 
@@ -270,14 +270,14 @@ I'm open to **SDE, backend, distributed systems, full-stack and AI/ML** opportun
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/raviteja-mutyala-786a66291/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:raviteja.mutyala.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/raviteja-mutyala-786a66291/"><img src="https://img.shields.io/badge/LinkedIn-Connect-e5484d?style=for-the-badge&logo=linkedin&logoColor=e8e2dc&labelColor=4a1c1c" /></a>
+<a href="mailto:raviteja.mutyala.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-e5484d?style=for-the-badge&logo=gmail&logoColor=e8e2dc&labelColor=4a1c1c" /></a>
 
 </div>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,100:6366f1&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:110c04,50:4a1c1c,100:8a2a2e&height=120&section=footer" width="100%"/>
 
 <div align="center">
 <i>Thanks for stopping by. Feel free to star a repo that catches your eye ⭐</i>
