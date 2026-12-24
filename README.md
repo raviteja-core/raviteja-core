@@ -3,12 +3,13 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:8b5cf6&height=220&section=header&text=Mutyala%20Raviteja&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=I%20learn%20new%20things%20by%20breaking%20everything%20down%20and%20building%20it.&descAlignY=58&descSize=18" width="100%"/>
 
 <a href="https://github.com/raviteja-core">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=8B5CF6&center=true&vCenter=true&width=700&lines=Backend+%26+Distributed+Systems+Engineer;Rust+%C2%B7+Python+%C2%B7+Kafka+%C2%B7+Kubernetes;Building+AI+agents+%26+local-first+apps;Open+to+SDE+%2F+Backend+%2F+AI-ML+roles&repeat=true" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=8B5CF6&center=true&vCenter=true&width=700&lines=Backend+%26+Distributed+Systems+Engineer;Go+%C2%B7+Rust+%C2%B7+Python+%C2%B7+Kafka+%C2%B7+Kubernetes;Building+AI+agents+%26+local-first+apps;Open+to+SDE+%2F+Backend+%2F+AI-ML+roles&repeat=true" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/raviteja-m-786a66291/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/raviteja-mutyala-786a66291/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://mutyala-raviteja.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-6366f1?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/></a>
 <a href="mailto:raviteja.mutyala.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://huggingface.co/MRaviteja"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
 
@@ -23,12 +24,13 @@
 
 ## 👋 About Me
 
+
 I got into CS through Google's *Introduction to Python* course on Coursera. Everything was new, and I fell in love with testing boundaries and experimenting. I haven't stopped since.
 
 I enjoy every phase of building software, from initial architecture to debugging to UI, and I'm happiest when a project forces me to understand a system all the way down.
 
 - 🎓 B.Tech CSE @ **SRM University AP** · Class of 2027
-- 💼 Backend Developer @ **KisanShakthi**, an agritech startup (Jun 2026 → present)
+- 💼 Previously Backend Developer @ **KisanShakthi**, an agritech startup (Jun 2026 → Sep 2026)
 - 🔭 Currently building **AegisFlight** (multi-agent drone autonomy) and hardening **ForgeRun** (distributed code-execution platform)
 - 🎯 Looking for: **Distributed Systems / Backend · Cloud & Platform · Mobile · Full-Stack · SDE · AI/ML**
 - 📚 Outside code: a huge fan of fiction, from movies and TV to anime and manga
@@ -50,6 +52,28 @@ I enjoy every phase of building software, from initial architecture to debugging
       </p>
     </td>
     <td width="50%" valign="top">
+      <h3 align="center">🔐 Keystone</h3>
+      <p align="center"><sub>Identity &amp; authorization platform</sub></p>
+      <p align="center">OAuth 2.0 / OIDC server and Zanzibar-style ReBAC engine in <b>Go</b>, with TOTP MFA, SCIM, hash-chained audit logs and a Spring Boot starter.</p>
+      <p align="center">
+        <a href="https://github.com/raviteja-core/Keystone">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=Keystone&theme=tokyonight&hide_border=true&v=2" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🛡️ PermBench</h3>
+      <p align="center"><sub>Permission-aware agent research</sub></p>
+      <p align="center">Benchmark for access control in tool-calling agents. LoRA-tuned Qwen2.5-3B raised strict task success from <b>49.5% → 99.0%</b> on a synthetic test set.</p>
+      <p align="center">
+        <a href="https://github.com/raviteja-core/permbench">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=permbench&theme=tokyonight&hide_border=true&v=2" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h3 align="center">📈 avellaneda-mm-sim</h3>
       <p align="center"><sub>Low-latency market-making simulator</sub></p>
       <p align="center">Rust matching engine with an arena-backed order book and lock-free SPSC pipeline. Peaks at <b>14.26M events/sec</b>, driven by self-exciting Hawkes order flow.</p>
@@ -62,44 +86,22 @@ I enjoy every phase of building software, from initial architecture to debugging
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🛸 AegisFlight</h3>
-      <p align="center"><sub>Multi-agent autonomous drone simulator</sub></p>
-      <p align="center">LangGraph + MCP agents (planner, perception, memory, safety supervisor) flying a simulated drone through <b>PX4 SITL &amp; Gazebo</b>.</p>
-      <p align="center">
-        <a href="https://github.com/raviteja-core/AegisFlight">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=AegisFlight&theme=tokyonight&hide_border=true&v=2" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
       <h3 align="center">🧞 ReportGenie AI</h3>
       <p align="center"><sub>Fine-tuned tool-calling model + KPI reporter</sub></p>
-      <p align="center">QLoRA-tuned Qwen2.5 for schema-strict tool calling, served locally via MCP. Tool-call reliability up from <b>81.2% → 99.6%</b> on adversarial tests.</p>
+      <p align="center">QLoRA-tuned Qwen2.5-3B for schema-strict tool calling, served locally via MCP. <b>100% schema compliance</b> and <b>99.8%</b> end-to-end correctness on 557 adversarial examples.</p>
       <p align="center">
         <a href="https://github.com/raviteja-core/ReportGenie-AI">
           <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=ReportGenie-AI&theme=tokyonight&hide_border=true&v=2" />
         </a>
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🤖 Jarvis Local Agent</h3>
-      <p align="center"><sub>Offline, privacy-first desktop AI assistant</sub></p>
-      <p align="center">Electron app orchestrating multiple local <b>Ollama</b> models for file-system and git workflows. Your code never leaves the machine.</p>
+      <h3 align="center">🧣 BlanketRun</h3>
+      <p align="center"><sub>Serverless winter-relief dispatch</sub></p>
+      <p align="center">Built on <b>AWS Lambda · DynamoDB · Step Functions</b> with idempotent, transactional claims that keep inventory consistent.</p>
       <p align="center">
-        <a href="https://github.com/raviteja-core/Jarvis-Local-Agent---Just-a-Rather-Very-Intelligent-System">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=Jarvis-Local-Agent---Just-a-Rather-Very-Intelligent-System&theme=tokyonight&hide_border=true&v=2" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🌍 Live DDoS Simulation</h3>
-      <p align="center"><sub>3D threat-intelligence dashboard</sub></p>
-      <p align="center">FastAPI async ingestion pipeline feeding a <b>Three.js / Globe.gl</b> globe, tracking 100+ live attack paths at 60 FPS.</p>
-      <p align="center">
-        <a href="https://github.com/raviteja-core/Live-DDOS-simmulation">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=Live-DDOS-simmulation&theme=tokyonight&hide_border=true&v=2" />
+        <a href="https://github.com/raviteja-core/Blanketrun">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=Blanketrun&theme=tokyonight&hide_border=true&v=2" />
         </a>
       </p>
     </td>
@@ -115,6 +117,15 @@ I enjoy every phase of building software, from initial architecture to debugging
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**AegisFlight**](https://github.com/raviteja-core/AegisFlight) | Multi-agent drone simulator with a deterministic safety supervisor | LangGraph · MCP · PX4 · Gazebo |
+| [**Recourse**](https://github.com/raviteja-core/Recourse) | Signed spending mandates and dispute handling for AI shopping agents | Next.js · TypeScript · PayPal APIs |
+| [**Precedent**](https://github.com/raviteja-core/Precedent) | Jira app that surfaces past decisions on new issues | Atlassian Forge · Rovo |
+| [**AeroShell**](https://github.com/raviteja-core/AeroShell) | Hardened desktop shell for 3D CAD viewports | Electron · C++20 · Three.js |
+| [**StockSense**](https://github.com/raviteja-core/StockSense) | Demand forecasting and inventory risk simulator | Python · SQL Server · Power BI |
+| [**Jarvis Local Agent**](https://github.com/raviteja-core/Jarvis-Local-Agent---Just-a-Rather-Very-Intelligent-System) | Offline desktop AI assistant | Electron · Ollama · LangChain |
+| [**Threat Intelligence Ingestion**](https://github.com/raviteja-core/Live-DDOS-simmulation) | Threat data ingestion with a 3D globe view | FastAPI · Three.js · Globe.gl |
+| **Paper Cutter Controller** | Real-time multi-axis motion controller with a Windows HMI | C++17 · .NET 8 WPF |
+| **Diabetic Retinopathy Grading** (team) | Severity grading of retinal images with attention heatmaps | PyTorch · EfficientNet-B4 · CBAM |
 | [**CredMate**](https://github.com/raviteja-core/CredMate) | Local-first credit & bill manager with biometrics and an atomic 6-step checkout flow | Flutter · Riverpod · Drift · GoRouter |
 | [**Hunt Copilot**](https://github.com/raviteja-core/Hunt-Copilot) | Offline-first job-hunt tracker: Kanban pipeline, resume indexer, interview prep bank | Flutter · Riverpod · Clean Architecture |
 | [**HYDRA**](https://github.com/raviteja-core/HYDRA) | Hydration tracker whose reminders survive Android Doze, with a circadian-aware goal algorithm | Kotlin · Jetpack Compose · Room |
@@ -137,13 +148,13 @@ I enjoy every phase of building software, from initial architecture to debugging
 <div align="center">
 
 **Languages**<br/>
-<img src="https://skillicons.dev/icons?i=py,cpp,rust,dart,kotlin,js,ts,java,cs" /><br/><br/>
+<img src="https://skillicons.dev/icons?i=py,go,cpp,rust,dart,kotlin,js,ts,java,cs" /><br/><br/>
 
 **Distributed Systems, Cloud & Ops**<br/>
 <img src="https://skillicons.dev/icons?i=kubernetes,docker,kafka,redis,terraform,aws,prometheus,grafana,linux,bash" /><br/><br/>
 
 **Backend, Web & Mobile**<br/>
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,electron,react,vite,tailwind,flutter,androidstudio" /><br/><br/>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,spring,nodejs,electron,react,vite,tailwind,flutter,androidstudio" /><br/><br/>
 
 **Data, ML & Graphics**<br/>
 <img src="https://skillicons.dev/icons?i=pytorch,opencv,pandas,numpy,threejs,unity" /><br/><br/>
@@ -164,10 +175,11 @@ I enjoy every phase of building software, from initial architecture to debugging
 
 | Role | Where | When |
 |---|---|---|
-| **Backend Developer** | KisanShakthi, agritech startup | Jun 2026 → Present |
-| **Virtual Intern** (NLP / ML) | Infosys, remote | Feb 2026 → Apr 2026 |
+| **Backend Developer** | KisanShakthi, agritech startup | Jun 2026 → Sep 2026 |
+| **Virtual Intern** (NLP / ML) | Infosys Springboard, remote | Feb 2026 → Apr 2026 |
 | **Freelance Web & Software Developer** | Independent | 2025 → Present |
 | **Software Development Trainee** | Edubot Software and Services | Jun 2025 → Jul 2025 |
+| **AI Intern** | Teachnook, remote | Nov 2023 → Dec 2023 |
 
 <details>
 <summary><b>What I've done in these roles</b></summary>
@@ -180,6 +192,16 @@ I enjoy every phase of building software, from initial architecture to debugging
 - **Edubot:** built *Code Reviewer*, an AI-powered code-analysis SaaS on Flask and Supabase, with modular REST APIs and roughly 90% test coverage.
 
 </details>
+
+<br/>
+
+## 🔬 Research
+
+| Work | Status |
+|---|---|
+| [**Permission-Aware Tool-Calling Agents**](https://github.com/raviteja-core/permbench) · undergraduate research at SRM University AP | UROP report submitted, Nov 2026 |
+| [**Deployment-Aware Explainable Multi-Organ Diagnosis**](https://github.com/nagarjuna741621/AI_medical_image_processing_multiorgan) · chest X-ray and brain MRI | Manuscript in preparation |
+| **Quantum Computing in Neurodegenerative Diseases** · systematic literature review | Ongoing |
 
 <br/>
 
@@ -197,6 +219,12 @@ I enjoy every phase of building software, from initial architecture to debugging
 - MongoDB Basics for Students *(May 2026)*
 - Google Cloud Skill Badges: *Inspect Rich Documents with Gemini Multimodality and Multimodal RAG* · *Prompt Design in Vertex AI* *(Apr 2026)*
 - Qiskit Global Summer School 2025 (IBM)
+- Machine Learning Specialization, DeepLearning.AI and Stanford *(Nov 2026)*
+- Anthropic Academy: *Building with the Claude API* · *Claude Code 101*
+- AWS Cloud Quest: Cloud Practitioner *(training badge)*
+- Quantum Fundamentals Program (2025–2026)
+- Power BI course (TNX, IIT Bhubaneswar Techno-Management Fest)
+- Product Matters 5.0 Bootcamp (E-Cell, IIT Guwahati)
 
 </details>
 
@@ -207,6 +235,7 @@ I enjoy every phase of building software, from initial architecture to debugging
 
 - 🥇 **Winner:** C2 Challenge 28 (Weekly Coding Challenge, May 2025)
 - 🇮🇳 **National participant:** Urban Vision Hackathon 2025 (Kotak IISc AI-ML Centre, IISc Bangalore)
+- 🧪 **Built for:** PayPal AI Hackathon 2026 (Recourse) · WeMakeDevs × AWS Winter Hacks (BlanketRun) · Atlassian Codegeist 2026 (Precedent)
 - 🌍 **Global participant:** World's Largest Hackathon 2025 (Bolt.new)
 - 🏙️ **Participant:** N.L. Dalmia Synapse 2026 (DecodeX, Mumbai)
 - ✅ **Cleared initial rounds:** Adobe India Hackathon (idea submission) and TVS Credit E.P.I.C 7.0 (MCQ + coding)
@@ -220,7 +249,7 @@ I enjoy every phase of building software, from initial architecture to debugging
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=raviteja-core&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=raviteja-core&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true&count_private=true" width="48%"/>
 <img src="https://streak-stats.demolab.com/?user=raviteja-core&theme=tokyonight&hide_border=true" width="48%"/>
 
 <br/>
@@ -245,7 +274,7 @@ I'm open to **SDE, backend, distributed systems, full-stack and AI/ML** opportun
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/raviteja-m-786a66291/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/raviteja-mutyala-786a66291/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:raviteja.mutyala.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
