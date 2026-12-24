@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:8b5cf6&height=220&section=header&text=Mutyala%20Raviteja&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=I%20learn%20new%20things%20by%20breaking%20everything%20down%20and%20building%20it.&descAlignY=58&descSize=18" width="100%"/>
-
-<a href="https://github.com/raviteja-core">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=8B5CF6&center=true&vCenter=true&width=700&lines=Backend+%26+Distributed+Systems+Engineer;Go+%C2%B7+Rust+%C2%B7+Python+%C2%B7+Kafka+%C2%B7+Kubernetes;Building+AI+agents+%26+local-first+apps;Open+to+SDE+%2F+Backend+%2F+AI-ML+roles&repeat=true" alt="Typing SVG" />
-</a>
+<img src="./banner.svg" alt="Mutyala Raviteja — Backend &amp; Distributed Systems" width="100%"/>
 
 <br/><br/>
 
