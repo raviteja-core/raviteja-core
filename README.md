@@ -27,7 +27,7 @@ I enjoy every phase of building software, from initial architecture to debugging
 
 - 🎓 B.Tech CSE @ **SRM University AP** · Class of 2027
 - 💼 Previously Backend Developer @ **KisanShakthi**, an agritech startup (Jun 2026 → Sep 2026)
-- 🔭 Currently building **AegisFlight** (multi-agent drone autonomy) and hardening **ForgeRun** (distributed code-execution platform)
+- 🔭 Currently building **AegisFlight** (multi-agent drone autonomy) and hardening **Forged in Code** (distributed code-execution platform)
 - 🎯 Looking for: **Distributed Systems / Backend · Cloud & Platform · Mobile · Full-Stack · SDE · AI/ML**
 - 📚 Outside code: a huge fan of fiction, from movies and TV to anime and manga
 
@@ -38,12 +38,12 @@ I enjoy every phase of building software, from initial architecture to debugging
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">⚙️ ForgeRun</h3>
+      <h3 align="center">⚙️ Forged in Code</h3>
       <p align="center"><sub>Distributed code-execution &amp; judge platform</sub></p>
       <p align="center">Event-driven judge on <b>Rust · Python · Kafka · Kubernetes</b>. Transactional outbox, gVisor-sandboxed runners, and a custom Rust scheduler with priority aging for multi-tenant fairness.</p>
       <p align="center">
         <a href="https://github.com/raviteja-core/Forged-In-Code">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=Forged-In-Code&bg_color=110c04&title_color=e5484d&text_color=e8e2dc&icon_color=e5484d&border_color=4a1c1c&v=2" />
+          <img src="./assets/pins/Forged-In-Code.svg" alt="Forged-In-Code repository card" />
         </a>
       </p>
     </td>
@@ -53,7 +53,7 @@ I enjoy every phase of building software, from initial architecture to debugging
       <p align="center">OAuth 2.0 / OIDC server and Zanzibar-style ReBAC engine in <b>Go</b>, with TOTP MFA, SCIM, hash-chained audit logs and a Spring Boot starter.</p>
       <p align="center">
         <a href="https://github.com/raviteja-core/Keystone">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=Keystone&bg_color=110c04&title_color=e5484d&text_color=e8e2dc&icon_color=e5484d&border_color=4a1c1c&v=2" />
+          <img src="./assets/pins/Keystone.svg" alt="Keystone repository card" />
         </a>
       </p>
     </td>
@@ -65,7 +65,7 @@ I enjoy every phase of building software, from initial architecture to debugging
       <p align="center">Benchmark for access control in tool-calling agents. LoRA-tuned Qwen2.5-3B raised strict task success from <b>49.5% → 99.0%</b> on a synthetic test set.</p>
       <p align="center">
         <a href="https://github.com/raviteja-core/permbench">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=permbench&bg_color=110c04&title_color=e5484d&text_color=e8e2dc&icon_color=e5484d&border_color=4a1c1c&v=2" />
+          <img src="./assets/pins/permbench.svg" alt="permbench repository card" />
         </a>
       </p>
     </td>
@@ -75,7 +75,7 @@ I enjoy every phase of building software, from initial architecture to debugging
       <p align="center">Rust matching engine with an arena-backed order book and lock-free SPSC pipeline. Peaks at <b>14.26M events/sec</b>, driven by self-exciting Hawkes order flow.</p>
       <p align="center">
         <a href="https://github.com/raviteja-core/avellaneda-mm-sim">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=avellaneda-mm-sim&bg_color=110c04&title_color=e5484d&text_color=e8e2dc&icon_color=e5484d&border_color=4a1c1c&v=2" />
+          <img src="./assets/pins/Avellaneda-mm-sim.svg" alt="Avellaneda-mm-sim repository card" />
         </a>
       </p>
     </td>
@@ -87,7 +87,7 @@ I enjoy every phase of building software, from initial architecture to debugging
       <p align="center">QLoRA-tuned Qwen2.5-3B for schema-strict tool calling, served locally via MCP. <b>100% schema compliance</b> and <b>99.8%</b> end-to-end correctness on 557 adversarial examples.</p>
       <p align="center">
         <a href="https://github.com/raviteja-core/ReportGenie-AI">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=ReportGenie-AI&bg_color=110c04&title_color=e5484d&text_color=e8e2dc&icon_color=e5484d&border_color=4a1c1c&v=2" />
+          <img src="./assets/pins/ReportGenie-AI.svg" alt="ReportGenie-AI repository card" />
         </a>
       </p>
     </td>
@@ -97,7 +97,7 @@ I enjoy every phase of building software, from initial architecture to debugging
       <p align="center">Built on <b>AWS Lambda · DynamoDB · Step Functions</b> with idempotent, transactional claims that keep inventory consistent.</p>
       <p align="center">
         <a href="https://github.com/raviteja-core/Blanketrun">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=raviteja-core&repo=Blanketrun&bg_color=110c04&title_color=e5484d&text_color=e8e2dc&icon_color=e5484d&border_color=4a1c1c&v=2" />
+          <img src="./assets/pins/Blanketrun.svg" alt="Blanketrun repository card" />
         </a>
       </p>
     </td>
