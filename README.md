@@ -26,7 +26,6 @@ I got into CS through Google's *Introduction to Python* course on Coursera. Ever
 I enjoy every phase of building software, from initial architecture to debugging to UI, and I'm happiest when a project forces me to understand a system all the way down.
 
 - 🎓 B.Tech CSE @ **SRM University AP** · Class of 2027
-- 💼 Previously Backend Developer @ **KisanShakthi**, an agritech startup (Jun 2026 → Sep 2026)
 - 🔭 Currently building **AegisFlight** (multi-agent drone autonomy) and hardening **Forged in Code** (distributed code-execution platform)
 - 🎯 Looking for: **Distributed Systems / Backend · Cloud & Platform · Mobile · Full-Stack · SDE · AI/ML**
 - 📚 Outside code: a huge fan of fiction, from movies and TV to anime and manga
@@ -171,7 +170,6 @@ I enjoy every phase of building software, from initial architecture to debugging
 
 | Role | Where | When |
 |---|---|---|
-| **Backend Developer** | KisanShakthi, agritech startup | Jun 2026 → Sep 2026 |
 | **Virtual Intern** (NLP / ML) | Infosys Springboard, remote | Feb 2026 → Apr 2026 |
 | **Freelance Web & Software Developer** | Independent | 2025 → Present |
 | **Software Development Trainee** | Edubot Software and Services | Jun 2025 → Jul 2025 |
@@ -182,7 +180,6 @@ I enjoy every phase of building software, from initial architecture to debugging
 
 <br/>
 
-- **KisanShakthi:** built scalable backend services for an equipment-rental platform connecting farmers and providers. Designed REST APIs, relational schemas and clean-architecture business logic, with secure auth, validation and persistence.
 - **Infosys:** built *NarrativeNexus*, an NLP framework for topic modeling, sentiment analysis and summarization, with preprocessing pipelines handling 10,000+ text records and analytics dashboards.
 - **Freelance:** shipped and maintained websites for local businesses, including deployment, domain setup, Google Search indexing and ongoing support.
 - **Edubot:** built *Code Reviewer*, an AI-powered code-analysis SaaS on Flask and Supabase, with modular REST APIs and roughly 90% test coverage.
